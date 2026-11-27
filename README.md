@@ -6,7 +6,7 @@ A small notification system. When a trigger fires (user login or logout), the ba
 
 - Frontend (admin dashboard): https://notification-system-flame.vercel.app/
 - Backend (API + Django admin): https://notification-system-xdl2.onrender.com
-- Walkthrough video: <<VIDEO_LINK>>
+- Walkthrough video: https://drive.google.com/file/d/1I83jCnBEDTHDMWy1Pj_x59R07eQakOsQ/view?usp=sharing
 - Code: https://github.com/yAnchalSharmaofficial/Notification_System
 
 Note: the backend runs on Render's free plan and sleeps when idle. The first request can take about a minute. Open the backend link once and wait before logging in.
